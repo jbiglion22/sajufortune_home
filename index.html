@@ -1,1 +1,83 @@
-운세주머니홈페이지
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운세주머니 - 사주, 신년운세, 오늘의 운세</title>
+<meta name="description" content="생년월일만 넣으면 내 사주로 풀어 주는 신년운세와 오늘의 운세. 분야별, 월별, 띠별 운세까지 한곳에서 보는 안드로이드 앱이에요.">
+<meta property="og:title" content="운세주머니">
+<meta property="og:description" content="생년월일 하나로 보는 내 사주, 신년운세, 오늘의 운세">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#C4161C">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- 앱이 Google Play에 나오면 아래 class="soon"을 지운다. 그러면 "출시 준비 중" 대신 설치 버튼이 나온다. -->
+<body class="soon">
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>운세주머니</h1>
+      <p class="lead">생년월일 하나로 보는<br>내 사주, 신년운세, 오늘의 운세</p>
+      <a class="button install" href="https://play.google.com/store/apps/details?id=com.phonensoft.sajufortune">Google Play에서 설치하기</a>
+      <p class="button wait">Google Play 출시 준비 중이에요</p>
+      <p class="small">안드로이드 앱 · 회원가입 없음</p>
+    </div>
+    <img src="images/pouch.webp" width="860" height="1280" alt="웃고 있는 복주머니에서 동전과 별, 초승달이 나오는 그림">
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2>주머니에 담긴 운세</h2>
+    <div class="menu">
+      <div class="red"><h3>신년 총운</h3><p>한 해의 흐름을 한 문장으로 먼저 보고, 상반기와 하반기, 조심할 것까지 이어서 읽어요.</p></div>
+      <div class="green"><h3>오늘의 운세</h3><p>내 사주와 오늘의 간지로 보는 하루 풀이. 좋은 일과 피할 일을 알려 드려요.</p></div>
+      <div class="blue"><h3>분야별 운세</h3><p>재물, 연애, 건강, 직장운을 다섯 단계 점수로 보여 드려요.</p></div>
+      <div class="black"><h3>월별 운세</h3><p>열두 달의 좋음, 보통, 조심과 그달의 좋은 날 달력을 봐요.</p></div>
+      <div class="yellow"><h3>띠별 운세</h3><p>생년월일 없이 띠만 고르면 바로 볼 수 있어요.</p></div>
+      <div class="white"><h3>내 사주 풀이</h3><p>여덟 글자와 일간, 오행, 십신을 쉬운 설명과 함께 봐요.</p></div>
+    </div>
+  </section>
+
+  <section class="screens">
+    <div class="wrap"><h2>앱 화면</h2></div>
+    <ul class="strip" tabindex="0" aria-label="앱 화면 여섯 장">
+      <li><img src="images/main.webp" width="540" height="960" alt="해의 이름과 운세 메뉴가 있는 첫 화면"><span>첫 화면</span></li>
+      <li><img src="images/today.webp" width="540" height="960" alt="하루 풀이와 좋은 일, 피할 일이 나오는 화면"><span>오늘의 운세</span></li>
+      <li><img src="images/field.webp" width="540" height="960" alt="재물운 점수와 풀이가 나오는 화면"><span>분야별 운세</span></li>
+      <li><img src="images/month.webp" width="540" height="960" alt="열두 달 칸과 고른 달의 풀이가 나오는 화면"><span>월별 운세</span></li>
+      <li><img src="images/saju.webp" width="540" height="960" alt="일간 풀이와 사주 글자 표가 나오는 화면"><span>내 사주 풀이</span></li>
+      <li><img src="images/zodiac.webp" width="540" height="960" alt="양띠의 풀이가 나오는 화면"><span>띠별 운세</span></li>
+    </ul>
+  </section>
+
+  <section class="wrap two">
+    <div>
+      <h2>사주는 이렇게 계산해요</h2>
+      <ul class="lines">
+        <li>해와 달은 입춘과 절기를 기준으로 나눠요.</li>
+        <li>양력과 음력, 윤달 생일을 모두 넣을 수 있어요.</li>
+        <li>태어난 시간을 몰라도 볼 수 있어요.</li>
+        <li>같은 생년월일이면 같은 해의 신년운세는 언제 봐도 같아요.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>생년월일은 내 폰에만</h2>
+      <p>생년월일과 태어난 시간, 성별, 별명은 폰에만 저장하고 개발자나 다른 회사에 보내지 않아요. 저장한 정보는 앱에서 언제든 지울 수 있어요.</p>
+      <p>앱에는 Google 광고가 나오고, 분야별·월별 운세의 일부는 광고를 보면 열려요. 광고를 위해 처리되는 정보는 <a href="privacy-policy.html">개인정보처리방침</a>에 적어 두었어요.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>운세는 재미로 봐 주세요.</p>
+    <p><a href="privacy-policy.html">개인정보처리방침</a></p>
+    <p>문의는 Google Play의 운세주머니 페이지에 있는 개발자 연락처로 해 주세요.</p>
+    <p>개발자: J.Biglion · 이메일: <a href="mailto:jbiglion22@gmail.com">jbiglion22@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
